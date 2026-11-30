@@ -1,216 +1,114 @@
 {
-  "prefix": [
-    "com",
-    "seanshubin"
-  ],
-  "name": [
-    "code",
-    "structure"
-  ],
-  "description": "Dependency Structure For Code",
-  "version": "1.1.3",
-  "language": "kotlin",
-  "developer": {
-    "name": "Sean Shubin",
-    "githubName": "SeanShubin",
-    "mavenUserName": "SeanShubin",
-    "organization": "Sean Shubin",
-    "url": "http://seanshubin.com/"
+  "prefix" : [ "com", "seanshubin" ],
+  "name" : [ "code", "structure" ],
+  "description" : "Dependency Structure For Code",
+  "version" : "1.1.3",
+  "language" : "kotlin",
+  "developer" : {
+    "name" : "Sean Shubin",
+    "githubName" : "SeanShubin",
+    "mavenUserName" : "SeanShubin",
+    "organization" : "Sean Shubin",
+    "url" : "http://seanshubin.com/"
   },
-  "global": [
-    "stdlib",
-    "test"
-  ],
-  "dependencies": {
-    "stdlib": {
-      "group": "org.jetbrains.kotlin",
-      "artifact": "kotlin-stdlib"
+  "global" : [ "stdlib", "test" ],
+  "dependencies" : {
+    "stdlib" : {
+      "group" : "org.jetbrains.kotlin",
+      "artifact" : "kotlin-stdlib"
     },
-    "coroutines": {
-      "group": "org.jetbrains.kotlinx",
-      "artifact": "kotlinx-coroutines-core"
+    "coroutines" : {
+      "group" : "org.jetbrains.kotlinx",
+      "artifact" : "kotlinx-coroutines-core"
     },
-    "test": {
-      "group": "org.jetbrains.kotlin",
-      "artifact": "kotlin-test-junit",
-      "scope": "test"
+    "test" : {
+      "group" : "org.jetbrains.kotlin",
+      "artifact" : "kotlin-test-junit",
+      "scope" : "test"
     },
-    "arrow": {
-      "group": "io.arrow-kt",
-      "artifact": "arrow-core"
+    "arrow" : {
+      "group" : "io.arrow-kt",
+      "artifact" : "arrow-core"
     },
-    "jackson": {
-      "group": "com.fasterxml.jackson.module",
-      "artifact": "jackson-module-kotlin"
+    "jackson" : {
+      "group" : "com.fasterxml.jackson.module",
+      "artifact" : "jackson-module-kotlin"
     },
-    "jackson-time": {
-      "group": "com.fasterxml.jackson.datatype",
-      "artifact": "jackson-datatype-jsr310"
+    "jackson-time" : {
+      "group" : "com.fasterxml.jackson.datatype",
+      "artifact" : "jackson-datatype-jsr310"
     },
-    "maven-plugin-api": {
-      "group": "org.apache.maven",
-      "artifact": "maven-plugin-api"
+    "maven-plugin-api" : {
+      "group" : "org.apache.maven",
+      "artifact" : "maven-plugin-api"
     },
-    "maven-project": {
-      "group": "org.apache.maven",
-      "artifact": "maven-project"
+    "maven-project" : {
+      "group" : "org.apache.maven",
+      "artifact" : "maven-project"
     },
-    "maven-plugin-annotations": {
-      "group": "org.apache.maven.plugin-tools",
-      "artifact": "maven-plugin-annotations"
+    "maven-plugin-annotations" : {
+      "group" : "org.apache.maven.plugin-tools",
+      "artifact" : "maven-plugin-annotations"
     }
   },
-  "versionOverrides": [],
-  "modules": {
-    "console": [
-      "composition"
-    ],
-    "maven": [
-      "composition",
-      "maven-project",
-      "maven-plugin-api",
-      "maven-plugin-annotations",
-      "pipeline"
-    ],
-    "composition": [
-      "config",
-      "pipeline"
-    ],
-    "model": [
-      "nameparser",
-      "relationparser",
-      "collection",
-      "tree"
-    ],
-    "events": [
-      "duration-format",
-      "model"
-    ],
-    "runtime": [
-      "contract-delegate",
-      "exec",
-      "model"
-    ],
-    "commands": [
-      "io",
-      "runtime",
-      "events"
-    ],
-    "reports": [
-      "model",
-      "html",
-      "io",
-      "dot",
-      "commands",
-      "events",
-      "json",
-      "duration-format",
-      "filefinder"
-    ],
-    "pipeline": [
-      "model",
-      "file-selection",
-      "config",
-      "contract-test",
-      "jvmformat",
-      "beamformat",
-      "kotlinsyntax",
-      "elixirsyntax",
-      "scalasyntax",
-      "javasyntax",
-      "typescriptsyntax",
-      "clojuresyntax",
-      "cycle",
-      "reports",
-      "commands",
-      "events",
-      "runtime"
-    ],
-    "filefinder": [
-      "contract-delegate"
-    ],
-    "file-selection": [
-      "contract-delegate"
-    ],
-    "contract-delegate": [],
-    "contract-test": [
-      "contract-delegate"
-    ],
-    "json": [
-      "jackson",
-      "jackson-time"
-    ],
-    "config": [
-      "contract-delegate",
-      "json",
-      "contract-test"
-    ],
-    "zip": [],
-    "relationparser": [],
-    "nameparser": [],
-    "jvmformat": [
-      "relationparser",
-      "contract-delegate"
-    ],
-    "beamformat": [
-      "relationparser",
-      "contract-delegate"
-    ],
-    "kotlinsyntax": [
-      "nameparser"
-    ],
-    "elixirsyntax": [
-      "nameparser"
-    ],
-    "scalasyntax": [
-      "nameparser"
-    ],
-    "javasyntax": [
-      "nameparser"
-    ],
-    "clojuresyntax": [
-      "nameparser"
-    ],
-    "typescriptsyntax": [
-      "relationparser",
-      "nameparser",
-      "contract-delegate",
-      "contract-test"
-    ],
-    "html": [],
-    "io": [],
-    "string": [],
-    "collection": [],
-    "dot": [],
-    "log": [],
-    "duration-format": [],
-    "tree": [],
-    "cycle": [],
-    "exec": [],
-    "stress": [
-      "duration-format"
-    ]
+  "versionOverrides" : [ ],
+  "modules" : {
+    "console" : [ "composition" ],
+    "maven" : [ "composition", "maven-project", "maven-plugin-api", "maven-plugin-annotations", "pipeline" ],
+    "composition" : [ "config", "pipeline" ],
+    "model" : [ "nameparser", "relationparser", "collection", "tree" ],
+    "events" : [ "duration-format", "model" ],
+    "runtime" : [ "contract-delegate", "exec", "model" ],
+    "commands" : [ "io", "runtime", "events" ],
+    "reports" : [ "model", "html", "io", "dot", "commands", "events", "json", "duration-format", "filefinder" ],
+    "pipeline" : [ "model", "file-selection", "config", "contract-test", "jvmformat", "beamformat", "kotlinsyntax", "elixirsyntax", "scalasyntax", "javasyntax", "typescriptsyntax", "clojuresyntax", "cycle", "reports", "commands", "events", "runtime" ],
+    "filefinder" : [ "contract-delegate" ],
+    "file-selection" : [ "contract-delegate" ],
+    "contract-delegate" : [ ],
+    "contract-test" : [ "contract-delegate" ],
+    "json" : [ "jackson", "jackson-time" ],
+    "config" : [ "contract-delegate", "json", "contract-test" ],
+    "zip" : [ ],
+    "relationparser" : [ ],
+    "nameparser" : [ ],
+    "jvmformat" : [ "relationparser", "contract-delegate" ],
+    "beamformat" : [ "relationparser", "contract-delegate" ],
+    "kotlinsyntax" : [ "nameparser" ],
+    "elixirsyntax" : [ "nameparser" ],
+    "scalasyntax" : [ "nameparser" ],
+    "javasyntax" : [ "nameparser" ],
+    "clojuresyntax" : [ "nameparser" ],
+    "typescriptsyntax" : [ "relationparser", "nameparser", "contract-delegate", "contract-test" ],
+    "html" : [ ],
+    "io" : [ ],
+    "string" : [ ],
+    "collection" : [ ],
+    "dot" : [ ],
+    "log" : [ ],
+    "duration-format" : [ ],
+    "tree" : [ ],
+    "cycle" : [ ],
+    "exec" : [ ],
+    "stress" : [ "duration-format" ]
   },
-  "javaVersion": "17",
-  "entryPoints": {
-    "console": "com.seanshubin.code.structure.console.CodeStructureApp",
-    "stress": "com.seanshubin.code.structure.stress.LargeProjectGeneratorApp"
+  "javaVersion" : "17",
+  "entryPoints" : {
+    "console" : "com.seanshubin.code.structure.console.CodeStructureApp",
+    "stress" : "com.seanshubin.code.structure.stress.LargeProjectGeneratorApp"
   },
-  "sourceDependencies": [
-    {
-      "sourceProjectPath": "../kotlin-reusable",
-      "moduleMapping": {
-        "html": "html",
-        "duration-format": "duration-format",
-        "file-selection": "file-selection"
-      }
+  "sourceDependencies" : [ {
+    "sourceProjectPath" : "../kotlin-reusable",
+    "moduleMapping" : {
+      "html" : "html",
+      "duration-format" : "duration-format",
+      "file-selection" : "file-selection"
     }
-  ],
-  "mavenPlugin": [
-    "maven"
-  ],
-  "generateCodeStructure": true,
-  "gradlePlugin": [],
-  "exports": [],
-  "publishToMavenCentral": false
+  } ],
+  "mavenPlugin" : [ "maven" ],
+  "generateCodeStructure" : true,
+  "gradlePlugin" : [ ],
+  "exports" : [ ],
+  "publishToMavenCentral" : false,
+  "buildSystem" : "maven",
+  "preset" : "none"
 }
